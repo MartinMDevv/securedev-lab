@@ -3,7 +3,7 @@
 # de Jenkins, así el pipeline no necesita el socket de Docker del host.
 # 21-nov: se sube desde 2.541.3-lts-jdk17 porque Jenkins avisó 4 grupos de vulnerabilidades
 # del núcleo (corregidas en LTS 2.580.2) y el fin de soporte de Java 17.
-FROM jenkins/jenkins:2.580.2-lts-jdk21
+FROM jenkins/jenkins:2.580.3-lts-jdk21
 
 USER root
 
